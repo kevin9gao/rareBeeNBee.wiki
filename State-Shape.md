@@ -1,4 +1,4 @@
-store = {
+`store = {
     session: {},
     bees: {
         beeId: {
@@ -21,4 +21,4 @@ store = {
         },
         optionalOrderedList: []
     }
-}
+}`
