@@ -1,4 +1,3 @@
-`
 store = {
     session: {},
     bees: {
@@ -23,4 +22,3 @@ store = {
         optionalOrderedList: []
     }
 }
-`
