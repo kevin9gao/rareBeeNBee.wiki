@@ -17,7 +17,7 @@
 ## users
 | users           | data type | details               |
 |-----------------|-----------|-----------------------|
-| id              | int       | not null, primary key |
+| id              | integer   | not null, primary key |
 | username        | varchar   | not null              |
 | email           | email     | not null              |
 | hashed_password | varchar   | not null              |
@@ -27,9 +27,9 @@
 ## bookings
 | bookings  | data type | details               |
 |-----------|-----------|-----------------------|
-| id        | int       | not null, primary key |
-| beeId     | int       | not null, foreign key |
-| userId    | int       | not null, foreign key |
+| id        | integer   | not null, primary key |
+| beeId     | integer   | not null, foreign key |
+| userId    | integer   | not null, foreign key |
 | startDate | datetime  | not null              |
 | endDate   | datetime  | not null              |
 | createdAt | timestamp | not null              |
