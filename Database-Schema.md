@@ -10,6 +10,7 @@
 | state     | varchar   | not null              |
 | country   | varchar   | not null              |
 | price     | decimal   | not null              |
+| imageUrl  | varchar   | not null              |
 | createdAt | timestamp | not null              |
 | updatedAt | timestamp | not null              |
 
@@ -35,3 +36,5 @@
 | updatedAt | timestamp | not null              |
 * `beeId` references `bees` table
 * `userId` references `users` table
+
+## images
