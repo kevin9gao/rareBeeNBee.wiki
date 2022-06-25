@@ -1,9 +1,9 @@
 ```
 store = {
     session: {},
-    spots: {
-        spotId: {
-            spotData,
+    bees: {
+        beeId: {
+            beeData,
             reviews:{
                 reviewId: {
                         reviewData,
@@ -18,7 +18,7 @@ store = {
         bookingId: {
             bookingData,
             user: {userData of user that booked}.
-            spot: {spotData for the booking}
+            bee: {beeData for the booking}
         },
         optionalOrderedList: []
     }
