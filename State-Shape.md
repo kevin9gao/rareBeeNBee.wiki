@@ -1,3 +1,4 @@
+```
 store = {
     session: {},
     spots: {
@@ -22,3 +23,4 @@ store = {
         optionalOrderedList: []
     }
 }
+```
