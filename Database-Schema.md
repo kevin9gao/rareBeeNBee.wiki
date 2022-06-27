@@ -6,6 +6,7 @@
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | username        | varchar   | not null              |
+| profilePic      | varchar   |                       |
 | email           | email     | not null              |
 | hashed_password | varchar   | not null              |
 | createdAt       | timestamp | not null              |
