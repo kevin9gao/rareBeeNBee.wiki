@@ -20,6 +20,7 @@
 | id              | integer   | not null, primary key |
 | username        | varchar   | not null              |
 | email           | email     | not null              |
+| full_name       | varchar   | not null              |
 | hashed_password | varchar   | not null              |
 | createdAt       | timestamp | not null              |
 | updatedAt       | timestamp | not null              |
