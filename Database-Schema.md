@@ -1,5 +1,16 @@
 # Database Schema
 
+
+## users
+| users           | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| username        | varchar   | not null              |
+| email           | email     | not null              |
+| hashed_password | varchar   | not null              |
+| createdAt       | timestamp | not null              |
+| updatedAt       | timestamp | not null              |
+
 ## bees
 | bees      | data type | details               |
 |-----------|-----------|-----------------------|
@@ -11,18 +22,10 @@
 | country   | varchar   | not null              |
 | price     | decimal   | not null              |
 | imageUrl  | varchar   | not null              |
+| userId    | integer   | not null, foreign key |
 | createdAt | timestamp | not null              |
 | updatedAt | timestamp | not null              |
-
-## users
-| users           | data type | details               |
-|-----------------|-----------|-----------------------|
-| id              | integer   | not null, primary key |
-| username        | varchar   | not null              |
-| email           | email     | not null              |
-| hashed_password | varchar   | not null              |
-| createdAt       | timestamp | not null              |
-| updatedAt       | timestamp | not null              |
+* `userId` references `users` table
 
 ## bookings
 | bookings  | data type | details               |
