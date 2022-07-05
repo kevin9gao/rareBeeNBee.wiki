@@ -10,7 +10,7 @@
 * Logged in users may cancel their appointments.
 * **Note:** Bee catchers must either release or raise the bees caught.
 
-# Reviews
+# Reviews (BONUS/Work In Progress)
 * Logged in users may leave reviews on bee spots they have made appointments for in the past.
 * All users may view reviews left by other users on bee spots.
 * Logged in users may delete their review.
