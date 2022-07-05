@@ -6,7 +6,7 @@
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | username        | varchar   | not null              |
-| profilePic      | varchar   |                       |
+| profilePicUrl   | varchar   |                       |
 | email           | email     | not null              |
 | hashed_password | varchar   | not null              |
 | createdAt       | timestamp | not null              |
@@ -24,6 +24,8 @@
 | price     | decimal   | not null              |
 | imageUrl  | varchar   | not null              |
 | userId    | integer   | not null, foreign key |
+|description| varchar   |                       |
+| details   | varchar   |                       |
 | createdAt | timestamp | not null              |
 | updatedAt | timestamp | not null              |
 * `userId` references `users` table
@@ -36,6 +38,10 @@
 | userId    | integer   | not null, foreign key |
 | startDate | datetime  | not null              |
 | endDate   | datetime  | not null              |
+| beeName   | varchar   | not null              |
+| location  | varchar   | not null              |
+| price     | number    | not null              |
+| totalPrice| number    | not null              |
 | createdAt | timestamp | not null              |
 | updatedAt | timestamp | not null              |
 * `beeId` references `bees` table
